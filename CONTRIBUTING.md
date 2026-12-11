@@ -5,8 +5,8 @@ Thanks for taking the time to contribute.
 ## Prerequisites
 
 - Rust 1.99 (pinned in `rust-toolchain.toml`)
-- A Kellnr read token if you want to resolve the published crates without the
-  local patch: `cargo login --registry kellnr`
+- No registry token or patch is needed: the workspace resolves the macros crate
+  by path.
 - `gh` for releases (optional)
 
 ## Setup

@@ -3,7 +3,7 @@ members = ["axum-cloudevents", "axum-cloudevents-macros"]
 resolver = "2"
 
 [workspace.package]
-version = "0.1.1"
+version = "0.1.2"
 edition = "2021"
 rust-version = "1.92"
 license = "MIT"
@@ -12,4 +12,4 @@ repository = "https://github.com/enchantednatures/axum-cloudevents"
 [workspace.dependencies]
 # Published to the private Kellnr registry. The local `.cargo/config.toml`
 # patches this to the workspace member so `cargo test` works without a token.
-axum-cloudevents-macros = { version = "0.1", registry = "kellnr" }
+axum-cloudevents-macros = { version = "0.1", path = "axum-cloudevents-macros" }

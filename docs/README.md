@@ -12,17 +12,11 @@
 
 <https://github.com/enchantednatures/axum-cloudevents>
 
-## Registry
+## Installing
 
-The crates are published to the private Kellnr registry:
-
-```toml
-[registries.kellnr]
-index = "sparse+https://crates.enchantednatures.com/api/v1/crates/"
-credential-provider = ["cargo:token"]
-```
+The crates are consumed from this git repository, pinned to a release tag:
 
 ```toml
 [dependencies]
-axum-cloudevents = { version = "0.1", registry = "kellnr" }
+axum-cloudevents = { git = "https://github.com/enchantednatures/axum-cloudevents", tag = "v0.1.2" }
 ```

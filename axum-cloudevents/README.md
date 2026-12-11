@@ -9,7 +9,7 @@ derive is re-exported from `axum-cloudevents-macros` behind the default
 
 ```toml
 [dependencies]
-axum-cloudevents = { version = "0.1", registry = "kellnr" }
+axum-cloudevents = { git = "https://github.com/enchantednatures/axum-cloudevents", tag = "v0.1.2" }
 ```
 
 The `CloudEventTagged` derive generates a manual

@@ -5,40 +5,20 @@ error handling, and testing.
 
 ## Installation
 
-The crates are published to the private Kellnr registry
-`https://crates.enchantednatures.com/api/v1/crates/`. Add the registry to
-`.cargo/config.toml`:
-
-```toml
-[registries.kellnr]
-index = "sparse+https://crates.enchantednatures.com/api/v1/crates/"
-credential-provider = ["cargo:token"]
-```
-
-Authenticate once:
-
-```bash
-cargo login --registry kellnr
-```
-
-Or set the token in the environment:
-
-```bash
-export CARGO_REGISTRIES_KELLNR_TOKEN=...
-```
-
-Then add the dependency:
+Depend on the public git repository and pin a release tag so builds are
+reproducible:
 
 ```toml
 [dependencies]
-axum-cloudevents = { version = "0.1", registry = "kellnr" }
+axum-cloudevents = { git = "https://github.com/enchantednatures/axum-cloudevents", tag = "v0.1.2" }
 ```
 
-The default `macros` feature re-exports the `CloudEventTagged` derive. Disable
-default features if you only need the extractor:
+No registry configuration or token is required. The default `macros` feature
+re-exports the `CloudEventTagged` derive. Disable default features if you only
+need the extractor:
 
 ```toml
-axum-cloudevents = { version = "0.1", registry = "kellnr", default-features = false }
+axum-cloudevents = { git = "https://github.com/enchantednatures/axum-cloudevents", tag = "v0.1.2", default-features = false }
 ```
 
 ## Basic handler

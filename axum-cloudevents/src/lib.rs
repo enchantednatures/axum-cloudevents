@@ -61,7 +61,7 @@
 //! Disable default features if you only need the extractor:
 //!
 //! ```toml
-//! axum-cloudevents = { version = "0.1", default-features = false, registry = "kellnr" }
+//! axum-cloudevents = { git = "https://github.com/enchantednatures/axum-cloudevents", tag = "v0.1.2", default-features = false }
 //! ```
 //!
 //! # Minimum supported Rust version

@@ -7,6 +7,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.1.2] - 2026-12-11
+
+### Changed
+
+- The crates are consumed from this git repository, pinned to the `v0.1.2`
+  tag. The repository no longer requires a Kellnr registry configuration,
+  token, or local patch: `axum-cloudevents-macros` is a path dependency, so
+  the workspace resolves when used as a git dependency.
+
 ### Added
 
 - Comprehensive rustdoc for the extractor, metadata, error type, header

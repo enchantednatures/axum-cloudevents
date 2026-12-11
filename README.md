@@ -30,29 +30,20 @@ supported, along with the `CloudEventTagged` derive for event-type routing.
 
 ## Installation
 
-The crates are published to the private Kellnr registry
-`https://crates.enchantednatures.com/api/v1/crates/`. Add the registry to
-`.cargo/config.toml`:
-
-```toml
-[registries.kellnr]
-index = "sparse+https://crates.enchantednatures.com/api/v1/crates/"
-credential-provider = ["cargo:token"]
-```
-
-Authenticate once with `cargo login --registry kellnr`, or provide
-`CARGO_REGISTRIES_KELLNR_TOKEN` in the environment. Then depend on the crate:
+Depend on the public git repository. Pin a release tag so builds are
+reproducible:
 
 ```toml
 [dependencies]
-axum-cloudevents = { version = "0.1", registry = "kellnr" }
+axum-cloudevents = { git = "https://github.com/enchantednatures/axum-cloudevents", tag = "v0.1.2" }
 ```
 
-The default `macros` feature enables the `CloudEventTagged` derive. Disable
-default features if you only need the extractor:
+The git repository works without any registry configuration or token. The
+default `macros` feature enables the `CloudEventTagged` derive. Disable default
+features if you only need the extractor:
 
 ```toml
-axum-cloudevents = { version = "0.1", registry = "kellnr", default-features = false }
+axum-cloudevents = { git = "https://github.com/enchantednatures/axum-cloudevents", tag = "v0.1.2", default-features = false }
 ```
 
 ## Quick start
